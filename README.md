@@ -9,7 +9,7 @@
 ---
 
 ### 🔐 About Me
-Hey! I'm **Jack** – a passionate **Cybersecurity Researcher** with a hacker mindset and a creative **Web Developer** who loves building secure, scalable, and modern web applications.
+Hey! I'm **Syed Suzain** – a passionate **Cybersecurity Researcher** with a hacker mindset and a creative **Web Developer** who loves building secure, scalable, and modern web applications.
 
 I specialize in:
 - 🕵️‍♂️ **Penetration Testing**, Network Scanning & Vulnerability Assessments
