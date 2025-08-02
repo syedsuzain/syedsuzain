@@ -1,10 +1,11 @@
 ## Hi there 👋
-<h1 align="center">👨‍💻 Jack | Cybersecurity Researcher & Web Developer 👨‍💻</h1>
+<h1 align="center">👨‍💻 Syed Suzain | Cybersecurity Researcher & Web Developer 👨‍💻</h1>
 
+<!--
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&multiline=true&width=600&lines=Cybersecurity+Researcher+%7C+Web+Developer;Javascript+%7C+Typescript+%7C+React+%7C+Node.js;Nmap+%7C+Wireshark+%7C+BurpSuite+%7C+Metasploit;Open+to+Work+and+Opportunities!" alt="Typing SVG" />
 </p>
-
+-->
 ---
 
 ### 🔐 About Me
@@ -12,11 +13,11 @@ Hey! I'm **Jack** – a passionate **Cybersecurity Researcher** with a hacker mi
 
 I specialize in:
 - 🕵️‍♂️ **Penetration Testing**, Network Scanning & Vulnerability Assessments
-- 🌐 Full-Stack Web Development with the MERN stack
+- 🌐 Full-Stack Web Development
 - 🧠 Staying ahead with the latest in web tech & infosec threats
 
 ---
-
+<!--
 ### 💻 Tech Stack
 
 #### 💡 Web Development
